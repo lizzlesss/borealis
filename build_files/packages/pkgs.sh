@@ -13,17 +13,13 @@ dnf install -y --allowerasing \
     openssl3-libs
 
 dnf config-manager enable \
-    fedora-multimedia
+    fedora-multimedia \
+    terra
 
 dnf install -y \
     https://github.com/nbfc-linux/nbfc-linux/releases/download/0.5.4/fedora-44-nbfc-linux-0.5.4-1.x86_64.rpm \
     mangohud \
+    scx-scheds \
+    scx-tools \
     steam \
     waydroid
-
-dnf copr enable -y sirlucjan/scx-scheds-cargo
-
-dnf install -y \
-    scx-scheds-git
-
-dnf copr disable -y sirlucjan/scx-scheds-cargo
