@@ -10,8 +10,8 @@ COPY build_files /
 COPY system_files /system_files
 
 # Base Image
-FROM ghcr.io/ublue-os/aurora:testing
-#FROM ghcr.io/ublue-os/aurora:testing-kde-nightly
+#FROM ghcr.io/ublue-os/aurora:testing
+FROM ghcr.io/ublue-os/aurora:testing-kde-nightly
 
 # RUN rm /opt && mkdir /opt
 
