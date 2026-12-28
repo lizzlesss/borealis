@@ -16,6 +16,8 @@ dnf config-manager enable \
     fedora-multimedia \
     terra
 
+echo "priority=1" | tee -a /usr/share/dnf5/repos.d/terra.repo
+
 dnf install -y \
     https://github.com/nbfc-linux/nbfc-linux/releases/download/0.5.4/fedora-44-nbfc-linux-0.5.4-1.x86_64.rpm \
     mangohud \
